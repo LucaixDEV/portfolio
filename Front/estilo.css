@@ -1,0 +1,444 @@
+body {
+  background-color: #FFFBF8;
+  justify-content: center; /* alinha no eixo horizontal */
+  margin: 0;
+  padding: 0; /* Removendo margens padrão do body */
+  font-family: 'Roboto', sans-serif;
+}
+
+.container{
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  /* background-color: red; */
+  column-gap: 24px;
+  height: 100vh;
+}
+
+/* **********************Início barra de Menu superior********************** */
+.barraMenu{  
+  /* background-color: red; */
+  grid-column: 1 / span 12;
+  height: 100%;
+  display: flex;
+}
+
+.espacoLogo{
+  /* background-color: blue; */
+  height: 50px;
+  margin-left: 10%;
+}
+
+.imglogo{
+  height: 100%;
+  width: 100%;
+}
+
+.iconesContato{
+  /* background-color: black; */
+  height: 100%;
+  margin-left: 46%;
+  gap: 10%;
+  display: flex;
+}
+
+.iconerede{
+  /* background-color: blueviolet; */
+  height: 100%;
+  width: 100%;
+}
+
+.imgRede{
+  width: 50px;
+  height: 50px;
+}
+/* **********************Fim barra de Menu superior********************** */
+
+.backgroundPrimeiraPag{
+  /* background-color: blue; */
+  grid-column: 1 / span 12;
+  margin-top: 2%;
+  background-image: url(imagens/Vector2.png);
+  background-repeat: no-repeat;
+  display: flex;
+}
+
+.primeiraPag{
+  /* background-color: aqua; */
+  margin-left: 15%;
+  margin-top: 2%;
+  display: flex;
+}
+
+.marcadorFolhaGrande{
+  /* background-color: red; */
+  height: 23%;
+  width: 11%;
+}
+
+.tituloPrimPag{
+  /* background-color: gray; */
+  color: #282120;
+  text-align: left;
+  font-size: 15px;
+  height: 23%;
+  padding-top: 1px; /* ou qualquer valor mínimo */
+}
+
+.barraTexto{
+  width: 0.5%;
+  height: 38%;
+  background-color: #EFCCBB;
+  padding-left: 1px; /* ou qualquer valor mínimo */
+  margin-top: 10%;
+  border-radius: 10px;
+  float: left;
+}
+
+.textoPrimPag{
+  /* background-color: green; */
+  width: 90%;
+  margin-top: 10%;
+  margin-left: 5%;
+}
+
+.ajustePrimPag{
+  width: 100%;
+  /* background-color: red; */
+}
+
+
+/* *******************Início botões******************* */
+
+.espacoBtn{
+  display: flex;
+  gap: 15%;
+  margin-left: 15%;
+  margin-top: 10%;
+}
+
+.btn{
+  background-color: #823016;
+  width: 150px;
+  height: 40px;
+  text-align: center;
+  color: #F9F1EC;
+  border-radius: 3px;
+  border: 1px solid #282120;
+  justify-content: center;
+}
+/* *******************Fim botões******************* */
+
+.espImagemLateralDir{
+  /* background-color: #823016; */
+  height: 63%;
+  width: 100%;
+  margin-top: 4%;
+}
+
+/* *******************Início carrossel******************* */
+
+.segundaPag{
+  background-color: #F9F1EC;
+  height: 800px;
+  grid-column: 1 / span 12;
+  padding-top: 1px; /* ou qualquer valor mínimo */
+}
+
+.areaSegParte{
+  /* background-color: red; */
+  width: 100%;
+  height: 700px;
+  margin-top: 3%;
+  display: flex;
+  gap: 10%;
+}
+
+.carrossel{
+  width: 50%;
+  height: 80%;
+  display: flex;
+}
+
+.imagemCarrossel{
+  width: 80%;
+  height: 100%;
+}
+
+.imgVidaAcad{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.marcadorFolha{
+  /* background-color: pink; */
+  width: 25%;
+  height: 90%;
+  margin-top: 1%;  
+}
+
+.imgfolhas{
+  /* background-color: black;*/
+  object-fit: cover;
+}
+
+.tituloCarrossel{
+  /* background-color: white; */
+  width: 69%;
+  height: 89%;
+  margin-top: 1%;
+  margin-left: 1%;
+  color: #282120;
+  letter-spacing: 1px;
+  text-align: left;
+  font-size: 20px;
+}
+
+.textoCarrossel{
+  /* background-color: green; */
+  width: 95%;
+  height: 68%;
+  margin-top: 1%;
+  margin-left: 5%;
+  color: #823016;
+  letter-spacing: 1px;
+  text-align: justify;
+  font-size: 15px;
+}
+
+.juntandoTituloCarrossel{
+  /* background-color: pink;*/
+  width: 95%;
+  height: 30%;
+  display: flex;
+  margin-left: 5%;
+}
+
+.informacoesCarrossel{
+  /* background-color: blue; */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* *******************Fim carrossel******************* */
+
+.backgroundTerceiraPag{
+  /* background-color: blue; */
+  height: 800px;
+  grid-column: 1 / span 12;
+  background-image: url(imagens/Vector3.png);
+  background-repeat: no-repeat;
+  padding-top: 1px; /* ou qualquer valor mínimo */
+}
+
+.terceiraPag{
+  /* background-color: green; */
+  height: 100%;
+  grid-column: 1 / span 12;
+  padding-top: 2%; /* ou qualquer valor mínimo */
+}
+
+.contTerceiraPag{
+  /* background-color: pink; */
+  height: 95%;
+  width: 70%;
+  margin-left: 15%;
+}
+
+.marcadorFolhaTerc{
+  /* background-color: white; */
+  width: 7%;
+  height: 100%;
+  margin-left: 40%;
+}
+
+.ajusteTercPag{
+  display: flex;
+  height: 25%;
+}
+
+.quadros{
+  /* background-color: black; */
+  gap: 15%;
+  height: 26%;
+  margin-top: 4%;
+}
+
+.quadro{
+  background-color: #EFCCBB;
+  height: 100%;
+  width: 15%;
+  border-radius: 25px;
+  border: 2px solid #823016;
+}
+
+.marcadorQuadro{
+  background-color: #823016;
+  width: 30px;
+  height: 5px;
+  border-radius: 5px;
+  margin-top: 50px;
+}
+
+.campoTerc{
+  /* background-color: red; */
+  height: 29.5%;
+  margin-top: 3%;
+}
+
+.textoTerc{
+  /* background-color: blue; */
+  height: 100%;
+  width: 40%;
+  margin-top: 5%;
+  margin-left: 2%;
+  color: #823016;
+  letter-spacing: 1px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.barraTexto3{
+  background-color: black;
+  width: 5px;
+  height: 70%;
+  border-radius: 5px;
+  background-color: #EFCCBB;
+}
+
+/* Início quarta página */
+.quartaPag{
+  /* background-color: gray; */
+  height: 700px;
+  grid-column: 1 / span 12;
+  display: flex;
+}
+
+.contQuartaPag{
+  /* background-color: blue; */
+  height: 60%;
+  width: 35%;
+  margin-top: 10%;
+  margin-left: 8%;
+  display: flex;
+}
+
+.espImagemLateralEsq{
+  /* background-color: green; */
+  width: 40%;
+  height: 50%;
+  margin-top: 10%;
+  border-top-right-radius: 210px;
+  border-bottom-right-radius: 210px;
+}
+
+.barraTexto4{
+  background-color: #EFCCBB;
+  width: 5px;
+  height: 70%;
+  border-radius: 5px;
+  margin-top: 5%;
+}
+
+.quaTexto{
+  /* background-color: purple; */
+  height: 70%;
+  width: 80%;
+  margin-top: 5%;
+  margin-left: 5%;
+}
+
+  /* Rodapé */
+
+.rodape{
+  background-color: #EFCCBB;
+  height: 200px;
+  padding-top: 1px;
+  width: 100%;
+}
+
+.logoRodape{
+  /* background-color: white; */
+  height: 32%;
+  margin-top: 1%;
+  margin-left: 10%;
+  width: 15%;
+}
+
+.espTextosRodape{
+  /* background-color: aqua; */
+  width: 80%;
+  height: 20%;
+  margin-top: 2.5%;
+  margin-left: 10%;
+  gap: 15%;
+}
+
+.textoRodape{
+  /* background-color: #282120; */
+  width: 25%;
+  height: 100%;
+  font-weight: bold;
+  color: #691E06;
+}
+
+/* *******************Gerais******************* */
+
+.lightItalic {
+  font-weight: 10;   /* Define o peso da fonte como "light" */
+  font-style: italic;   /* Define o estilo da fonte como "itálico" */
+}
+
+.width100{
+  width: 100%;
+  justify-content: center;/* Alinha a imagem horizontalmente no centro */
+  align-items: center; /* Alinha a imagem verticalmente no centro */
+  display: flex;/* Ativa o Flexbox para alinhar o conteúdo */
+}
+
+.flexCenter{
+  justify-content: center;/* Alinha a imagem horizontalmente no centro */
+  align-items: center; /* Alinha a imagem verticalmente no centro */
+  display: flex;/* Ativa o Flexbox para alinhar o conteúdo */
+}
+
+.bolinha{
+  background-color: #823016;
+  width: 5px;
+  height: 5px;
+  border-radius: 5px;
+  margin-top: 50px;  
+}
+
+.gap4px{
+  gap: 4px;
+}
+
+.textoPadraoMarrom{
+  color: #823016;
+  letter-spacing: 1px;
+  text-align: left;
+  font-size: 20px;
+}
+
+.flexCenterImg{
+  justify-content: center;/* Alinha a imagem horizontalmente no centro */
+  align-items: center; /* Alinha a imagem verticalmente no centro */
+  display: flex;/* Ativa o Flexbox para alinhar o conteúdo */
+  width: 100%;
+  height: 100%;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+footer{
+  /* background-color: red; */
+  grid-column: 1 / span 12;
+  height: 100%;
+  display: flex;
+}
